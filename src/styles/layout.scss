@@ -1,5 +1,8 @@
 body {
 	font-family: 'Lora', serif;
+	display: flex;
+	flex-direction: column;
+	min-height: 100vh;
 }
 html,
 body {
@@ -14,10 +17,14 @@ header {
 	background-color: #08970a;
 	color: white;
 }
+main {
+	flex: 1;
+}
 footer {
 	background-color: #220011;
 	color: white;
 	width: 100%;
 	height: auto;
 	padding: 10px;
+	margin-top: auto;
 }

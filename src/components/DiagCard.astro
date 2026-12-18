@@ -1,9 +1,8 @@
 ---
-const { text, linkText, href} = Astro.props;
-import '../styles/card-parallelogram.scss';
+const { text } = Astro.props;
+import '../styles/diagcard.scss';
 ---
 
 <div class="card-parallelogram">
     <p>{text}</p>
-    <a href={href}>{linkText}</a>
 </div>
